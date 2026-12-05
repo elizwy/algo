@@ -26,4 +26,8 @@ public class TreeNode {
     public TreeNode right(){
         return right;
     }
+
+    public int val(){
+        return val;
+    }
 }
