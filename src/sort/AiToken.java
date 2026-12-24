@@ -30,9 +30,7 @@ public class AiToken {
         for (Integer token : reverse.keySet()){
             result.addAll(new ArrayList<Integer>(reverse.get(token)));
         }
-
-
-
+        return null;
 
 
     }
