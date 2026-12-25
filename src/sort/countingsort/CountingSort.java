@@ -1,4 +1,4 @@
-package sort;
+package sort.countingsort;
 
 public class CountingSort {
     /**
@@ -27,10 +27,9 @@ public class CountingSort {
         // 构建有序列表
         int start=0;
         int[] output = new int[nums.length];
-        for (int i = 0; i < output.length; ) {
-            while (frequency[i]>0) {
+        for (int i = 0; i <= maxId; i++) {
+            for(int j=start;j<frequency[i];j++){
                 output[start++] =i;
-                frequency[i] --;
             }
         }
         return output;
