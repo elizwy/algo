@@ -1,9 +1,9 @@
-package day11;
+package thread;
 
 import java.util.concurrent.locks.Condition;
 import java.util.concurrent.locks.ReentrantLock;
 
-public class thread02 {
+public class condition {
     static volatile int number=1;
     static int max=100;
     public static final ReentrantLock lock = new ReentrantLock();

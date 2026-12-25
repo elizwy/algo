@@ -1,6 +1,6 @@
-package day11;
+package thread;
 
-public class thread {
+public class synchronize {
     static volatile int number=1;
     static int max=100;
     static volatile Object A = new Object();
